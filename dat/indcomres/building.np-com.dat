@@ -3,7 +3,7 @@ level=1
 name=np-com-ricefield-01
 copyright=wa
 obj=building
-type=com
+type=ind
 dims=1,1,4
 
 backImage[0][0][0][0][0][0]=com-ricefield.0.0
@@ -35,7 +35,7 @@ level=2
 name=np-com-ricefield-02
 copyright=wa
 obj=building
-type=com
+type=ind
 dims=1,1,4
 
 backImage[0][0][0][0][0][0]=com-ricefield.5.0
@@ -67,7 +67,7 @@ level=3
 name=np-com-ricefield-03
 copyright=wa
 obj=building
-type=com
+type=ind
 dims=1,1,4
 
 backImage[0][0][0][0][0][0]=com-ricefield.10.0

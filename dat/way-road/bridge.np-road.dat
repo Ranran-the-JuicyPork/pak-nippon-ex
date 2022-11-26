@@ -9,8 +9,12 @@ topspeed=120
 pillar_distance=2
 pillar_asymmetric=1
 max_length=20
-#intro_year=1960
-#intro_month=7
+
+has_own_way_graphics=1
+
+intro_year=1960
+intro_month=7
+
 cursor=road-100n-bridge.6.1
 icon=> road-100n-bridge.6.0
 backImage2[NS][0]=road-100n-bridge.0.0,0,16
@@ -72,8 +76,12 @@ topspeed=90
 pillar_distance=2
 pillar_asymmetric=1
 max_length=20
-#intro_year=1960
-#intro_month=7
+
+has_own_way_graphics=1
+
+intro_year=1960
+intro_month=7
+
 cursor=road-100r-bridge.6.1
 icon=> road-100r-bridge.6.0
 #cursor=road-100r-bridge.6.1
@@ -133,8 +141,11 @@ copyright=wa
 waytype=road
 cost=7500
 maintenance=300
+
 topspeed=70
 max_length=10
+
+has_own_way_graphics=1
 
 cursor=road-bridge-3.8.1
 icon=> road-bridge-3.8.0
@@ -213,6 +224,8 @@ maintenance=200
 topspeed=40
 max_length=5
 
+has_own_way_graphics=1
+
 cursor=road-bridge-4.8.1
 icon=> road-bridge-4.8.0
 
@@ -287,13 +300,20 @@ copyright=wa
 waytype=road
 cost=2000
 maintenance=100
-topspeed=10
+
+topspeed=25
 max_length=10
+max_weight=10
+
 pillar_distance=1
 pillar_asymmetric=1
 
+has_own_way_graphics=1
+
 cursor=road-bridge-5.8.1
 icon=> road-bridge-5.8.0
+
+retire_year=1940
 
 backRamp[N][0]=road-bridge-5.0.0,0,0
 backRamp[W][0]=road-bridge-5.0.1,0,0

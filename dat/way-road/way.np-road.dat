@@ -5,8 +5,10 @@ cost=7500
 copyright=wa
 maintenance=300
 topspeed=50
-max_weight=100
+max_weight=10
 waytype=road
+
+wear_capacity=3000000
 
 cursor=cityroad.7.1
 icon=> cityroad.7.0
@@ -86,8 +88,10 @@ copyright=wa
 cost=4000
 maintenance=200
 topspeed=45
-max_weight=100
+max_weight=10
 waytype=road
+
+wear_capacity=2000000
 
 cursor=road-40n.7.1
 icon=> road-40n.7.0
@@ -168,8 +172,10 @@ copyright=wa
 cost=7500
 maintenance=300
 topspeed=70
-max_weight=100
+max_weight=10
 waytype=road
+
+wear_capacity=5000000
 
 cursor=road-70r.7.1
 icon=> road-70r.7.0
@@ -247,12 +253,17 @@ diagonal[SE][1]=road-70r-winter.6.3
 obj=way
 name=np-highway
 copyright=wa
-cost=10000
+cost=20000
 maintenance=500
 topspeed=120
-max_weight=100
+max_weight=10
 waytype=road
 draw_as_ding=1
+
+wear_capacity=200000000
+
+intro_year=1960
+intro_month=7
 
 cursor=road-100n.7.1
 icon=> road-100n.7.0
@@ -319,15 +330,18 @@ imageUp2[6][1]=road-100n-winter.5.3
 obj=way
 name=np-elevated-highway
 copyright=wa
-cost=20000
+cost=40000
 maintenance=500
 topspeed=120
-max_weight=100
-#intro_year=1960
-#intro_month=7
+max_weight=10
+
+intro_year=1960
+intro_month=7
 waytype=road
 system_type=1
 draw_as_ding=1
+
+wear_capacity=200000000
 
 cursor=road-100n-elv.7.1
 icon=> road-100n-elv.7.0
@@ -365,12 +379,17 @@ imageUp2[6][0]=road-100n-elv.5.3,0,16
 obj=way
 name=np-two-lane-highway
 copyright=wa
-cost=10000
+cost=20000
 maintenance=500
 topspeed=90
-max_weight=100
+max_weight=10
 waytype=road
 draw_as_ding=1
+
+wear_capacity=200000000
+
+intro_year=1960
+intro_month=7
 
 cursor=road-100r.7.1
 icon=> road-100r.7.0
@@ -448,13 +467,15 @@ diagonal[SE][1]=road-100r-winter.6.3
 obj=way
 name=np-elevated-two-lane-highway
 copyright=wa
-cost=20000
+cost=40000
 maintenance=500
 topspeed=90
-max_weight=100
+max_weight=10
 waytype=road
 system_type=1
 draw_as_ding=1
+
+wear_capacity=200000000
 
 cursor=road-100r-elv.7.1
 icon=> road-100r-elv.7.0
@@ -500,8 +521,10 @@ copyright=wa
 cost=2000
 maintenance=100
 topspeed=25
-max_weight=15
+max_weight=10
 waytype=road
+
+wear_capacity=2000000
 
 icon=> dirt-road.9.0
 cursor=dirt-road.9.1
@@ -586,8 +609,10 @@ copyright=wa
 cost=4000
 maintenance=300
 topspeed=40
-max_weight=30
+max_weight=10
 waytype=road
+
+wear_capacity=1000000
 
 icon=> gravel-road.9.0
 cursor=gravel-road.9.1

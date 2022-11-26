@@ -1,96 +1,477 @@
 obj=roadsign
-name=np-rail-signals
-copyright=wa
+name=np-rail-signal-tc2
+#単線自動閉塞 2灯
+copyright=wa/ranran
 waytype=track
-cost=750
+cost=700
+maintenance=3000
+
+aspects=2
+max_speed=75
+
+working_method=track_circuit_block
 is_signal=1
-image[N][0]=rail-signals.0.0
-image[S][0]=rail-signals.0.1
-image[E][0]=rail-signals.0.2
-image[W][0]=rail-signals.0.3
-image[N][1]=rail-signals.0.4
-image[S][1]=rail-signals.0.5
-image[E][1]=rail-signals.0.6
-image[W][1]=rail-signals.0.7
-icon=> rail-signals.0.12
-cursor=rail-signals.0.13
----
-obj=roadsign
-name=np-rail-presignals
-copyright=wa
-waytype=track
-cost=1500
-is_presignal=1
-image[N][0]=rail-signals.1.0
-image[S][0]=rail-signals.1.1
-image[E][0]=rail-signals.1.2
-image[W][0]=rail-signals.1.3
-image[N][1]=rail-signals.1.4
-image[S][1]=rail-signals.1.5
-image[E][1]=rail-signals.1.6
-image[W][1]=rail-signals.1.7
-image[N][2]=rail-signals.1.8
-image[S][2]=rail-signals.1.9
-image[E][2]=rail-signals.1.10
-image[W][2]=rail-signals.1.11
+has_selective_choose=0
+has_call_on=0
+max_distance_to_signalbox=0
+permissive=0
+
+# R
+image[0]=rail-signals.1.0
+image[1]=rail-signals.1.1
+image[2]=rail-signals.1.2
+image[3]=rail-signals.1.3
+# G
+image[4]=rail-signals.1.4
+image[5]=rail-signals.1.5
+image[6]=rail-signals.1.6
+image[7]=rail-signals.1.7
+
 icon=> rail-signals.1.12
 cursor=rail-signals.1.13
 ---
 obj=roadsign
-name=np-rail-prioritysignal
-copyright=wa
-waytype=track
-cost=1500
-is_prioritysignal=1
-image[N][0]=rail-signals.7.0
-image[S][0]=rail-signals.7.1
-image[E][0]=rail-signals.7.2
-image[W][0]=rail-signals.7.3
-image[N][1]=rail-signals.7.4
-image[S][1]=rail-signals.7.5
-image[E][1]=rail-signals.7.6
-image[W][1]=rail-signals.7.7
-image[N][2]=rail-signals.7.8
-image[S][2]=rail-signals.7.9
-image[E][2]=rail-signals.7.10
-image[W][2]=rail-signals.7.11
-icon=> rail-signals.7.12
-cursor=rail-signals.7.13
----
-obj=roadsign
-name=np-rail-long-block-signals
+name=np-rail-signal-tc3
+#単線自動閉塞 3灯
 copyright=wa
 waytype=track
 cost=750
-is_longBlockSignal=1
-image[N][0]=rail-signals.2.0
-image[S][0]=rail-signals.2.1
-image[E][0]=rail-signals.2.2
-image[W][0]=rail-signals.2.3
-image[N][1]=rail-signals.2.4
-image[S][1]=rail-signals.2.5
-image[E][1]=rail-signals.2.6
-image[W][1]=rail-signals.2.7
+maintenance=5000
+
+aspects=3
+max_speed=120
+
+working_method=track_circuit_block
+is_signal=1
+has_selective_choose=0
+has_call_on=0
+max_distance_to_signalbox=0
+permissive=0
+
+# R
+image[0]=rail-signals.0.0
+image[1]=rail-signals.0.1
+image[2]=rail-signals.0.2
+image[3]=rail-signals.0.3
+# G
+image[4]=rail-signals.0.4
+image[5]=rail-signals.0.5
+image[6]=rail-signals.0.6
+image[7]=rail-signals.0.7
+# Y
+image[8]=rail-signals.0.8
+image[9]=rail-signals.0.9
+image[10]=rail-signals.0.10
+image[11]=rail-signals.0.11
+
+icon=> rail-signals.0.12
+cursor=rail-signals.0.13
+---
+obj=roadsign
+name=np-rail-signal-tc4
+#単線自動閉塞 4灯
+copyright=wa/ranran
+waytype=track
+cost=850
+maintenance=6000
+
+aspects=4
+max_speed=130
+
+working_method=track_circuit_block
+is_signal=1
+has_selective_choose=0
+has_call_on=0
+max_distance_to_signalbox=0
+permissive=0
+
+# R
+image[0]=rail-signals.8.0
+image[1]=rail-signals.8.1
+image[2]=rail-signals.8.2
+image[3]=rail-signals.8.3
+# G
+image[4]=rail-signals.8.4
+image[5]=rail-signals.8.5
+image[6]=rail-signals.8.6
+image[7]=rail-signals.8.7
+# Y
+image[8]=rail-signals.8.8
+image[9]=rail-signals.8.9
+image[10]=rail-signals.8.10
+image[11]=rail-signals.8.11
+# YG
+image[12]=rail-signals.9.8
+image[13]=rail-signals.9.9
+image[14]=rail-signals.9.10
+image[15]=rail-signals.9.11
+
+icon=> rail-signals.8.12
+cursor=rail-signals.8.13
+---
+obj=roadsign
+name=np-rail-signal-tc5
+# 単線自動閉塞 5灯
+copyright=wa/ranran
+waytype=track
+cost=1100
+maintenance=8000
+
+aspects=5
+max_speed=160
+
+working_method=track_circuit_block
+is_signal=1
+has_selective_choose=0
+has_call_on=0
+max_distance_to_signalbox=0
+permissive=0
+
+# R
+image[0]=rail-signals.10.0
+image[1]=rail-signals.10.1
+image[2]=rail-signals.10.2
+image[3]=rail-signals.10.3
+# GG
+image[4]=rail-signals.10.4
+image[5]=rail-signals.10.5
+image[6]=rail-signals.10.6
+image[7]=rail-signals.10.7
+# Y
+image[8]=rail-signals.10.8
+image[9]=rail-signals.10.9
+image[10]=rail-signals.10.10
+image[11]=rail-signals.10.11
+# YG
+image[12]=rail-signals.11.4
+image[13]=rail-signals.11.5
+image[14]=rail-signals.11.6
+image[15]=rail-signals.11.7
+# G
+image[16]=rail-signals.11.0
+image[17]=rail-signals.11.1
+image[18]=rail-signals.11.2
+image[19]=rail-signals.11.3
+
+icon=> rail-signals.10.12
+cursor=rail-signals.10.13
+---
+obj=roadsign
+name=np-rail-presignals
+#遠方
+copyright=wa/ranran
+waytype=track
+cost=500
+maintenance=500
+
+aspects=2
+max_speed=160
+
+working_method=track_circuit_block
+is_presignal=1
+
+# 赤は不要
+#image[0]=rail-signals-ex.5.0
+#image[1]=rail-signals-ex.5.1
+#image[2]=rail-signals-ex.5.2
+#image[3]=rail-signals-ex.5.3
+
+# DANGER = Y
+image[0]=rail-signals-ex.5.4
+image[1]=rail-signals-ex.5.5
+image[2]=rail-signals-ex.5.6
+image[3]=rail-signals-ex.5.7
+
+# CLEAR = G
+image[4]=rail-signals-ex.5.8
+image[5]=rail-signals-ex.5.9
+image[6]=rail-signals-ex.5.10
+image[7]=rail-signals-ex.5.11
+icon=> rail-signals-ex.5.12
+cursor=rail-signals-ex.5.13
+---
+obj=roadsign
+name=np-rail-callon-signal-ab
+#複線自動閉塞 3灯 誘導
+copyright=wa
+waytype=track
+cost=900
+maintenance=6000
+
+working_method=absolute_block
+is_signal=1
+permissive=1
+has_call_on=1
+
+aspects=3
+max_speed=75
+
+# R
+image[0]=rail-signals-ex.2.0
+image[1]=rail-signals-ex.2.1
+image[2]=rail-signals-ex.2.2
+image[3]=rail-signals-ex.2.3
+# G
+image[4]=rail-signals-ex.2.4
+image[5]=rail-signals-ex.2.5
+image[6]=rail-signals-ex.2.6
+image[7]=rail-signals-ex.2.7
+# Y
+image[8]=rail-signals-ex.2.8
+image[9]=rail-signals-ex.2.9
+image[10]=rail-signals-ex.2.10
+image[11]=rail-signals-ex.2.11
+# call on
+image[0]=rail-signals-ex.1.8
+image[1]=rail-signals-ex.2.1
+image[2]=rail-signals-ex.1.10
+image[3]=rail-signals-ex.2.3
+icon=> rail-signals-ex.2.12
+cursor=rail-signals-ex.2.13
+---
+obj=roadsign
+name=np-rail-callon-signal-tc
+#単線自動閉塞 3灯 誘導
+copyright=wa
+waytype=track
+cost=1000
+maintenance=7000
+
+working_method=track_circuit_block
+is_signal=1
+permissive=1
+has_call_on=1
+
+aspects=3
+max_speed=75
+
+# R
+image[0]=rail-signals.2.0
+image[1]=rail-signals.2.1
+image[2]=rail-signals.2.2
+image[3]=rail-signals.2.3
+# G
+image[4]=rail-signals.2.4
+image[5]=rail-signals.2.5
+image[6]=rail-signals.2.6
+image[7]=rail-signals.2.7
+# Y
+image[8]=rail-signals.2.8
+image[9]=rail-signals.2.9
+image[10]=rail-signals.2.10
+image[11]=rail-signals.2.11
+# call on
+image[0]=rail-signals.1.8
+image[1]=rail-signals.2.1
+image[2]=rail-signals.1.10
+image[3]=rail-signals.2.3
 icon=> rail-signals.2.12
 cursor=rail-signals.2.13
 ---
 obj=roadsign
-name=np-rail-choose-signals
+name=np-rail-signal-ab3
+#複線自動閉塞 3灯
+copyright=wa
+waytype=track
+cost=650
+maintenance=4000
+
+working_method=absolute_block
+is_signal=1
+
+aspects=3
+max_speed=120
+
+# R
+image[0]=rail-signals-ex.0.0
+image[1]=rail-signals-ex.0.1
+image[2]=rail-signals-ex.0.2
+image[3]=rail-signals-ex.0.3
+# G
+image[4]=rail-signals-ex.0.4
+image[5]=rail-signals-ex.0.5
+image[6]=rail-signals-ex.0.6
+image[7]=rail-signals-ex.0.7
+# Y
+image[8]=rail-signals-ex.0.8
+image[9]=rail-signals-ex.0.9
+image[10]=rail-signals-ex.0.10
+image[11]=rail-signals-ex.0.11
+icon=> rail-signals-ex.0.12
+cursor=rail-signals-ex.0.13
+---
+obj=roadsign
+name=np-rail-signal-ab4
+# 複線自動閉塞 4灯
+copyright=wa/ranran
+waytype=track
+cost=850
+maintenance=5000
+
+aspects=4
+max_speed=130
+
+working_method=absolute_block
+is_signal=1
+has_selective_choose=0
+has_call_on=0
+max_distance_to_signalbox=0
+permissive=0
+
+# R
+image[0]=rail-signals-ex.8.0
+image[1]=rail-signals-ex.8.1
+image[2]=rail-signals-ex.8.2
+image[3]=rail-signals-ex.8.3
+# G
+image[4]=rail-signals-ex.8.4
+image[5]=rail-signals-ex.8.5
+image[6]=rail-signals-ex.8.6
+image[7]=rail-signals-ex.8.7
+# Y
+image[8]=rail-signals-ex.8.8
+image[9]=rail-signals-ex.8.9
+image[10]=rail-signals-ex.8.10
+image[11]=rail-signals-ex.8.11
+# YG
+image[12]=rail-signals-ex.9.8
+image[13]=rail-signals-ex.9.9
+image[14]=rail-signals-ex.9.10
+image[15]=rail-signals-ex.9.11
+
+icon=> rail-signals-ex.8.12
+cursor=rail-signals-ex.8.13
+---
+obj=roadsign
+name=np-rail-signal-ab5
+# 複線自動閉塞 5灯
+copyright=wa/ranran
+waytype=track
+cost=1050
+maintenance=7000
+
+aspects=5
+#暫定対応
+#max_speed=160
+max_speed=400
+
+working_method=absolute_block
+is_signal=1
+has_selective_choose=0
+has_call_on=0
+max_distance_to_signalbox=0
+permissive=0
+
+# R
+image[0]=rail-signals-ex.10.0
+image[1]=rail-signals-ex.10.1
+image[2]=rail-signals-ex.10.2
+image[3]=rail-signals-ex.10.3
+# GG
+image[4]=rail-signals-ex.10.4
+image[5]=rail-signals-ex.10.5
+image[6]=rail-signals-ex.10.6
+image[7]=rail-signals-ex.10.7
+# Y
+image[8]=rail-signals-ex.10.8
+image[9]=rail-signals-ex.10.9
+image[10]=rail-signals-ex.10.10
+image[11]=rail-signals-ex.10.11
+# YG
+image[12]=rail-signals-ex.11.4
+image[13]=rail-signals-ex.11.5
+image[14]=rail-signals-ex.11.6
+image[15]=rail-signals-ex.11.7
+# G
+image[16]=rail-signals-ex.11.0
+image[17]=rail-signals-ex.11.1
+image[18]=rail-signals-ex.11.2
+image[19]=rail-signals-ex.11.3
+
+icon=> rail-signals-ex.10.12
+cursor=rail-signals-ex.10.13
+---
+obj=roadsign
+name=np-rail-choose-signal-tc
 copyright=wa
 waytype=track
 cost=2500
+maintenance=10000
+
+aspects=3
+max_speed=110
+working_method=track_circuit_block
 is_signal=1
 free_route=1
-image[N][0]=rail-signals.3.0
-image[S][0]=rail-signals.3.1
-image[E][0]=rail-signals.3.2
-image[W][0]=rail-signals.3.3
-image[N][1]=rail-signals.3.4
-image[S][1]=rail-signals.3.5
-image[E][1]=rail-signals.3.6
-image[W][1]=rail-signals.3.7
+has_selective_choose=1
+# R
+image[0]=rail-signals.3.0
+image[1]=rail-signals.3.1
+image[2]=rail-signals.3.2
+image[3]=rail-signals.3.3
+# sub G
+image[4]=rail-signals.3.8
+image[5]=rail-signals.3.9
+image[6]=rail-signals.3.10
+image[7]=rail-signals.3.11
+# sub Y
+image[8]=rail-signals.4.8
+image[9]=rail-signals.4.9
+image[10]=rail-signals.4.10
+image[11]=rail-signals.4.11
+# main G
+image[12]=rail-signals.3.4
+image[13]=rail-signals.3.5
+image[14]=rail-signals.3.6
+image[15]=rail-signals.3.7
+# main Y
+image[16]=rail-signals.4.4
+image[17]=rail-signals.4.5
+image[18]=rail-signals.4.6
+image[19]=rail-signals.4.7
 icon=> rail-signals.3.12
 cursor=rail-signals.3.13
+---
+obj=roadsign
+name=np-rail-choose-signal-ab
+copyright=wa
+waytype=track
+cost=2500
+maintenance=10000
+
+aspects=3
+max_speed=110
+working_method=absolute_block
+is_signal=1
+free_route=1
+has_selective_choose=1
+# R
+image[0]=rail-signals-ex.3.0
+image[1]=rail-signals-ex.3.1
+image[2]=rail-signals-ex.3.2
+image[3]=rail-signals-ex.3.3
+# sub G
+image[4]=rail-signals-ex.3.8
+image[5]=rail-signals-ex.3.9
+image[6]=rail-signals-ex.3.10
+image[7]=rail-signals-ex.3.11
+# sub Y
+image[8]=rail-signals-ex.4.8
+image[9]=rail-signals-ex.4.9
+image[10]=rail-signals-ex.4.10
+image[11]=rail-signals-ex.4.11
+# main G
+image[12]=rail-signals-ex.3.4
+image[13]=rail-signals-ex.3.5
+image[14]=rail-signals-ex.3.6
+image[15]=rail-signals-ex.3.7
+# main Y
+image[16]=rail-signals-ex.4.4
+image[17]=rail-signals-ex.4.5
+image[18]=rail-signals-ex.4.6
+image[19]=rail-signals-ex.4.7
+icon=> rail-signals.3-ex.12
+cursor=rail-signals.3-ex.13
 ---
 obj=roadsign
 name=np-rail-close
@@ -98,11 +479,13 @@ copyright=wa
 cost=500
 waytype=track
 min_speed=0
+max_speed=500
 single_way=1
-image[N][0]=rail-signals.4.0
-image[S][0]=rail-signals.4.1
-image[E][0]=rail-signals.4.2
-image[W][0]=rail-signals.4.3
+maintenance=0
+image[0]=rail-signals.4.0
+image[1]=rail-signals.4.1
+image[2]=rail-signals.4.2
+image[3]=rail-signals.4.3
 icon=> rail-signals.4.12
 cursor=rail-signals.4.13
 ---
@@ -112,10 +495,12 @@ copyright=wa
 cost=500
 waytype=track
 end_of_choose=1
-image[N][0]=rail-signals.5.0
-image[S][0]=rail-signals.5.1
-image[E][0]=rail-signals.5.2
-image[W][0]=rail-signals.5.3
+maintenance=0
+max_speed=125
+image[0]=rail-signals.5.0
+image[1]=rail-signals.5.1
+image[2]=rail-signals.5.2
+image[3]=rail-signals.5.3
 icon=> rail-signals.5.12
 cursor=rail-signals.5.13
 ---
@@ -123,12 +508,14 @@ obj=roadsign
 name=np-rail-gate
 copyright=wa
 cost=500
+maintenance=20
 waytype=track
 is_private=1
-image[NS][0]=rail-signals.6.0
-image[EW][0]=rail-signals.6.1
-image[NS][1]=rail-signals.6.2
-image[EW][1]=rail-signals.6.3
+max_speed=500
+image[0]=rail-signals.6.0
+image[1]=rail-signals.6.1
+image[2]=rail-signals.6.2
+image[3]=rail-signals.6.3
 icon=> rail-signals.6.12
 cursor=rail-signals.6.13
 ---
@@ -137,91 +524,49 @@ name=np-rail-signals-semaphore
 copyright=wa
 waytype=track
 cost=750
+maintenance=30
+
+allow_underground=0
+
+aspects=2
+max_speed=95
+
+working_method=token_block
 is_signal=1
-image[N][0]=rail-semaphore-signals.0.0
-image[S][0]=rail-semaphore-signals.0.1
-image[E][0]=rail-semaphore-signals.0.2
-image[W][0]=rail-semaphore-signals.0.3
-image[N][1]=rail-semaphore-signals.0.4
-image[S][1]=rail-semaphore-signals.0.5
-image[E][1]=rail-semaphore-signals.0.6
-image[W][1]=rail-semaphore-signals.0.7
+is_longblocksignal=0
+
+# R
+image[0]=rail-semaphore-signals.0.0
+image[1]=rail-semaphore-signals.0.1
+image[2]=rail-semaphore-signals.0.2
+image[3]=rail-semaphore-signals.0.3
+# G
+image[4]=rail-semaphore-signals.0.4
+image[5]=rail-semaphore-signals.0.5
+image[6]=rail-semaphore-signals.0.6
+image[7]=rail-semaphore-signals.0.7
 icon=> rail-semaphore-signals.0.12
 cursor=rail-semaphore-signals.0.13
 ---
+name=np-rail-end-of-signalling
+copyright=ranran
+
 obj=roadsign
-name=np-rail-presignals-semaphore
-copyright=wa
 waytype=track
-cost=1500
-is_presignal=1
-image[N][0]=rail-semaphore-signals.1.0
-image[S][0]=rail-semaphore-signals.1.1
-image[E][0]=rail-semaphore-signals.1.2
-image[W][0]=rail-semaphore-signals.1.3
-image[N][1]=rail-semaphore-signals.1.4
-image[S][1]=rail-semaphore-signals.1.5
-image[E][1]=rail-semaphore-signals.1.6
-image[W][1]=rail-semaphore-signals.1.7
-image[N][2]=rail-semaphore-signals.1.8
-image[S][2]=rail-semaphore-signals.1.9
-image[E][2]=rail-semaphore-signals.1.10
-image[W][2]=rail-semaphore-signals.1.11
-icon=> rail-semaphore-signals.1.12
-cursor=rail-semaphore-signals.1.13
----
-obj=roadsign
-name=np-rail-prioritysignal-semaphore
-copyright=wa
-waytype=track
-cost=1500
-is_prioritysignal=1
-image[N][0]=rail-semaphore-signals.7.0
-image[S][0]=rail-semaphore-signals.7.1
-image[E][0]=rail-semaphore-signals.7.2
-image[W][0]=rail-semaphore-signals.7.3
-image[N][1]=rail-semaphore-signals.7.4
-image[S][1]=rail-semaphore-signals.7.5
-image[E][1]=rail-semaphore-signals.7.6
-image[W][1]=rail-semaphore-signals.7.7
-image[N][2]=rail-semaphore-signals.7.8
-image[S][2]=rail-semaphore-signals.7.9
-image[E][2]=rail-semaphore-signals.7.10
-image[W][2]=rail-semaphore-signals.7.11
-icon=> rail-semaphore-signals.7.12
-cursor=rail-semaphore-signals.7.13
----
-obj=roadsign
-name=np-rail-long-block-signals-semaphore
-copyright=wa
-waytype=track
-cost=750
-is_longBlockSignal=1
-image[N][0]=rail-semaphore-signals.2.0
-image[S][0]=rail-semaphore-signals.2.1
-image[E][0]=rail-semaphore-signals.2.2
-image[W][0]=rail-semaphore-signals.2.3
-image[N][1]=rail-semaphore-signals.2.4
-image[S][1]=rail-semaphore-signals.2.5
-image[E][1]=rail-semaphore-signals.2.6
-image[W][1]=rail-semaphore-signals.2.7
-icon=> rail-semaphore-signals.2.12
-cursor=rail-semaphore-signals.2.13
----
-obj=roadsign
-name=np-rail-choose-signals-semaphore
-copyright=wa
-waytype=track
-cost=2500
+intro_year=1872
+intro_month=10
+
+cost=500
+maintenance=0
+signal_groups=0
+
+working_method=drive_by_sight
 is_signal=1
-free_route=1
-image[N][0]=rail-semaphore-signals.3.0
-image[S][0]=rail-semaphore-signals.3.1
-image[E][0]=rail-semaphore-signals.3.2
-image[W][0]=rail-semaphore-signals.3.3
-image[N][1]=rail-semaphore-signals.3.4
-image[S][1]=rail-semaphore-signals.3.5
-image[E][1]=rail-semaphore-signals.3.6
-image[W][1]=rail-semaphore-signals.3.7
-icon=> rail-semaphore-signals.3.12
-cursor=rail-semaphore-signals.3.13
+allow_underground=2
+max_speed=45
+image[0]=rail-signals.7.0
+image[1]=rail-signals.7.1
+image[2]=rail-signals.7.2
+image[3]=rail-signals.7.3
+icon=> rail-signals.7.12
+cursor=rail-signals.7.13

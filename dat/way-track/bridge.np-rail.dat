@@ -10,6 +10,10 @@ pillar_distance=2
 pillar_asymmetric=1
 max_length=20
 
+max_weight=3000
+
+has_own_way_graphics=1
+
 cursor=bridge-1.8.1
 icon=> bridge-1.8.0
 
@@ -56,6 +60,10 @@ topspeed=450
 pillar_distance=2
 pillar_asymmetric=1
 max_length=20
+max_height=6
+
+max_weight=3000
+has_own_way_graphics=1
 
 cursor=bridge-2.8.1
 icon=> bridge-2.8.0
@@ -98,10 +106,14 @@ copyright=wa
 waytype=track
 cost=10000
 maintenance=400
-topspeed=130
+topspeed=110
 pillar_distance=2
 pillar_asymmetric=1
 max_length=10
+max_height=4
+max_weight=500
+
+has_own_way_graphics=1
 
 cursor=bridge-3.8.1
 icon=> bridge-3.8.0
@@ -148,6 +160,10 @@ topspeed=130
 pillar_distance=3
 pillar_asymmetric=1
 max_length=10
+max_height=3
+max_weight=1100
+
+has_own_way_graphics=1
 
 cursor=bridge-4.8.1
 icon=> bridge-4.8.0

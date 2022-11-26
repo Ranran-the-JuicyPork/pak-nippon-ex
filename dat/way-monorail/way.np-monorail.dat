@@ -11,6 +11,8 @@ max_weight=110
 waytype=monorail_track
 system_type=1
 
+wear_capacity=3840000000
+
 icon=> monorail-elv.9.0
 cursor=monorail-elv.9.1
 
@@ -76,6 +78,8 @@ max_weight=110
 waytype=monorail_track
 system_type=0
 draw_as_ding=1
+
+wear_capacity=3840000000
 
 icon=> monorail-ground.9.0
 cursor=monorail-ground.9.1

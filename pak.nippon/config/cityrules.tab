@@ -1,195 +1,340 @@
 # cityrules.tab
 #
-# City building rules (new fashion)
+# City building rules
 #
-# author: Hj. Malthaner <hansjoerg.malthaner@gmx.de>
-# date:   25-Nov-03
-# update: 22-Aug-04
-# update: 5-Jan-05
+# author: (´・ω・｀)
+
+# Renovation count proportional setting type...
+renovation_influence_type = 2
+
+# Static renovation stats
+renovations_count = 10
+renovations_try = 25
+renovation_range = 10
+
+# Renovation range proportional setting type...
+proportional_renovation_radius = 1
+# If the above value is set to one these proportional percentage values are used otherwise renovation_range is used
+# Set them all to the same value (for example 50 which would always use 50% of the city size) for a simple proportional renovation range for all cities
+renovation_range_proportions_village = 70
+renovation_range_proportions_city = 60
+renovation_range_proportions_capital = 50
+# Additional proportional values used for each building type...
+proportional_renovation_range_type = 1
+# If the above value is 1 then previous range values are multiplied by these percentage values
+renovation_range_com=100
+renovation_range_ind=180
+renovation_range_res=200
+
+# If the below value is 1 buildings further from the city centre are less likely to be renovated
+# though if it is 0 a building at the maximum allowable distance from the centre would be equally
+# likely to be renovated as one adjacent to the city centre
+renovation_distance_chance = 1
+
+# how far cities should be minimum apart  // 最小都市(集落中心)間距離(default 16マス=2km)
+minimum_city_distance = 16
+
+# chance for renovation versus new building (bigger number => less sprawling) // 建築物改装確率(%)(市域拡大と排反)(default 50)
+renovation_percentage = 50
+
+# citys will not growth further along exiting roads, if the buildings density is lower (in percent) // 市域を拡張する建物物比率の閾値(%)(default 55) (´・ω・｀)高くしすぎると街が三国志の街のように完全な四角になるよ
+minimum_building_desity = 55
 
 
-# chance for renovation versus new building (bigger number => less sprawling)
-renovation_percentage = 12
-
-# citys will not growth further along exiting roads, if the buildings density is lower (in percent)
-minimum_building_density = 20
-
-#
+#------------------------------------------------------------------------------------------------------
 # relative affinities for certain building types which can lead to clustering of certain building types
-#
+# 市内建築物(エリア)生成ルール。
+# 旅客の流れやミニマップや統計表示に影響するのでタイプの偽装は極力しないほうがよい
+# (´・ω・｀)2019年のパッチ以降、COMが非常に建設されにくくなっている
+# (´・ω・｀)さらに繊細すぎてちょっと変更するだけでかなり壊れる。特にstart_score
 
-# avoid building next to industry
+# 住宅地 / 人が住む建物。人口にカウントされる。住人(買い物客・旅行客・通勤客)の移動の起点・発生源となる。人口0の駐車場も作れる
 res_start_score = 0
-res_near_ind = -8
-res_near_com = 0
-res_near_res = 8
+res_near_ind = -20
+res_near_com = -10
+res_near_res = 0
 
-# everywhere is good, next to com best
-com_start_score = -10
-com_near_ind = 1
-com_near_com = 8
-com_near_res = 1
+# 商業・駐車場 / 商いをする(顧客を持つ)建物。買い物客と通勤客の目的地となる
+com_start_score = 0
+com_near_ind = 0
+com_near_com = 10
+com_near_res = 10
 
-# next to res means expensive filters and no truck after 10 pm => avoid this ...
+# 農地・工場・倉庫・駐車場 / 人が住まず顧客も持たず住人の働き場となる建物。通勤移動の目的地となる
 ind_start_score = 0
-ind_near_ind = 8
-ind_near_com = 0
-ind_near_res = -8
+ind_near_ind = 80
+ind_near_com = 20
+ind_near_res = -5
 
 
+# 同一クラスタの隣接確率(倍)。背反するものは減少する。(default 10)
+cluster_factor = 10
+
+
+#------------------------------------------------------------------------------------------------------
+# .....
+# .....
+# ..n..
+# .....
+# .....
 #
-# now the actual building rules. They can be up to 7x7.
-# allowed sizes are 3x3 5x5 and 7x7!
-#
+# .......
+# .......
+# .......
+# ...n...
+# .......
+# .......
+# .......
 
-#
-# Symbols in rules:
-# S = must not be road
-# s = must be road
-# n = must be bare land
-# H = must not be house
-# h = must be house
-# T = not a stop	// added in 88.03.3
 
-# t = is a stop // added in 88.03.
-# U = allowed slope for roads
+#------------------------------------------------------------------------------------------------------
+# 建築物
+# 道路ができてほしくない場所＝建物100%
 
-# u = forbidden slope for roads
+# 角
+# ...
+# .ns
+# .ss
+house_1 = ... .ns .ss
+house_1.chance = -7
+house_2 = ... sn. ss.
+house_2.chance = -7
 
-# . = anything matches
-# SPACE = next row
-#
-# Each row must have EXACTLY the same number of members!
-#
-
-#  ...
-#  Hn.
-#  sss
-house_1 = ... Hn. sss
-house_1.chance = -2
-house_2 = ... .nH sss
-house_2.chance = -2
-
-#  ...
-#  .ns
-#  .ss
-#house_3 = ... .ns .ss
-#house_3.chance = -7
-#house_4 = ... sn. ss.
-#house_4.chance = -7
-
-#  ...
-#  hns
-#  .ss
-house_3 = ... hns .ss
+# 角2
+# .....
+# ..S..
+# ..nhs
+# ..sss
+# .....
+house_3 =..... ..S.. ..nhs ..sss .....
 house_3.chance = -7
-house_4 = ... snh ss.
+house_4 =..... ..S.. shn.. sss.. .....
 house_4.chance = -7
 
-#  .h.
-#  hns
-#  .sH
-house_5 = .h. hns .sH
+# 建築物に囲まれた空白地(道沿い。袋小路防止)
+# .h.
+# hnh
+# .s.
+house_5 = .h. hnh .s.
 house_5.chance = -7
-house_6 = .h. snh Hs.
+
+# 建築物に囲まれた空白地(袋小路予防。区画の形成)
+# hhh
+# hnh
+# ...
+house_6 = hhh hnh ...
 house_6.chance = -7
 
-#  .h.
-#  hnh
-#  .s.
-house_7 = .h. hnh .s.
+# 道を塞ぐ可能性が無いなら区画を形成 ※要検証
+# ..S..
+# ..S..
+# .hnh.
+# ..S..
+# ..S..
+house_7 = ..S.. ..S.. .hnh. ..S.. ..S..
 house_7.chance = -7
 
-#  hhh
-#  hnh
-#  ...
-house_8 = hhh hnh ...
+# 道路が作れない斜面の手前で接続を阻害しないなら建物優先
+# .s.
+# SnS
+# .u.
+house_8 = .s. SnS .u.
 house_8.chance = -7
 
-#  ...
-#  hnh
-#  ...
-house_9 = ... hnh ...
+# 3マス区画形成補助
+# ..s..
+# ..h..
+# .SnS.
+# .....
+# ..s..
+house_9 = ..s.. ..h.. .SnS. ..... ..s..
 house_9.chance = -7
 
-#  ...
-#  s.h
-#  ...
-house_10 = ... snh ...
-house_10.chance = -7
+# 道路から3マス目までok、4マス目は×。道を塞がないよう
+# ...s...
+# ...h...
+# ...h...
+# ..SnS..
+# ...H...
+# .......
+# .......
+house_10 = ...s... ...h... ...h... ..SnS.. ...H... ....... .......
+house_10.chance = -6
 
-#  sss
-#  nnn
-#  ...
-house_11 = sss nnn ...
+# 交差点が連続するのを予防
+# .....
+# .....
+# ..n..
+# ssss.
+# .s...
+house_11 = ..... ..... ..n.. ssss. .s...
 house_11.chance = -7
+house_12 = ..... ..... ..n.. .ssss ...s.
+house_12.chance = -7
 
-#################################################
-# 直線延伸
-#  ...
-#  SnS
-#  SsS
-road_1 = ... SnS SsS
-road_1.chance = 0
+# x4+長方形区画形成促進
+# .shh...
+# .shh...
+# .shh...
+# .shn...
+# .......
+# .......
+# .......
+house_13 = .shh... .shh... .shh... .shn... ....... ....... .......
+house_13.chance = -7
+house_14 = ...hhs. ...hhs. ...hhs. ...nhs. ....... ....... .......
+house_14.chance = -7
 
-# 丁字路作成
-#  .....
-#  .S.S.
-#  SSnSS
-#  sssss
-#  .....
-road_2 = ..... .S.S. SSnSS sssss .....
-road_2.chance = 7
+# 道路が入り込めないように埋める。袋小路抑制の補完
+# .....
+# hhhh.
+# hSnh.
+# .....
+# .....
+house_15 = ..... ..... hhhh. hSnh. .....
+house_15.chance = -7
+house_16 = ..... ..... .hhhh .hnSh .....
+house_16.chance = -7
 
-# 丁字路から十字路
-#  .....
-#  .....
-#  .SnS.
-#  .sss.
-#  ..s..
-road_3 = ..... ..... .SnS. .sss. ..s..
-road_3.chance = 0
 
-# 丁字路2列
-#  .......
-#  .......
-#  .......
-#  .SSnSSs
-#  sssssss
-#  .......
-#  .......
-road_4 = ....... ....... ....... .SSnSSs sssssss ....... .......
-road_4.chance = 0
-road_5 = ....... ....... ....... sSSnSS. sssssss ....... .......
-road_5.chance = 0
+#------------------------------------------------------------------------------------------------------
+# 道路設置規則 
+# ポイント
+# 0.建物が建って欲しくない場所＝道路100%
+# 1.坂道を形成できない方向へは伸びにくい。 2.家の建っている方向へは伸びない(袋小路の抑制)
+# 3.分岐条件を厳しく(1マスおきに分岐させない)。交差点はなるべく連続しない
+# 4.直線道路ができやすい 5.分断の抑制と接続の優先 6.斜め直線もある程度形成される
+# 
+# // chance:-4=25% -3=20% 0=12.5% 2=10% 4=8.33%  8=6.25%
 
-# L字
-#  .....
-#  .....
-#  SSnS.
-#  sssS.
-#  S.S..
-road_6 = ..... ..... SSnS. sssS. S.S..
-road_6.chance = 0
-road_7 = ..... ..... .SnSS .Ssss ..S.S
-road_7.chance = 0
+# .....
+# .....
+# ..n..
+# .....
+# .....
+#
+# .......
+# .......
+# .......
+# ...n...
+# .......
+# .......
+# .......
 
-# L字→丁字路 or 丁字路→十字路
-#  .....
-#  .....
-#  .SnS.
-#  .ss..
-#  ..s..
-road_8 = ..... ..... .SnS. .ss.. ..s..
-road_8.chance = 0
-road_9 = ..... ..... .SnS. ..ss. ..s..
-road_9.chance = 0
+# 初期用（役所建設時の道路）。初期以外での分岐率を低くするために確率は最低に
+# .S.S.
+# ..s..
+# SSnSS
+# ..H..
+# ..H..
+road_1 = .S.S. ..s.. SSnSS ..H.. ..H..
+road_1.chance = 8
 
-# 接続
-#  .S.
-#  snS
-#  Ss.
-road_10 = .S. snS Ss.
-road_10.chance = 7
-road_11 = .S. Sns .sS
-road_11.chance = 7
+
+# ..s..
+# SSsSS
+# ..n..
+# ..H..
+# .....
+road_2 = ..s.. SSsSS ..n.. ..H.. .....
+road_2.chance = -7
+
+# 分岐&直進1：LまたはT字路からの分岐(8.33%x2方向) # ※交差点が連続しないように修正
+# ..sS.
+# sss..
+# SSn.S
+# ..H..
+# .....
+road_3 = ..sS. sss.. SSn.S ..H.. .....
+road_3.chance = 4
+# 対称
+road_4 = .Ss.. ..sss S.nSS ..H.. .....
+road_4.chance = 4
+
+# .......
+# .SS.SS.
+# ssss...
+# SSSn...
+# ...H...
+# .......
+# .......
+road_5 = ....... .SS.SS. ssss... SSSn.S. ...H... ....... .......
+road_5.chance = -2
+road_6 = ....... .SS.SS. ...ssss .S.nSSS ...H... ....... .......
+road_6.chance = -2
+
+# 接続(中3マス)
+# .......
+# .......
+# ...s...
+# .SSnSS.
+# .SSHSS.
+# .SSHSS.
+# ...s...
+road_7 = ....... ....... ...s... .SSnSS. .SSHSS. .SSHSS. ...s...
+road_7.chance = -7
+
+# 接続(中2マス)
+# .......
+# ...s...
+# ...s...
+# .SSnSS.
+# .SSHSS.
+# ...s...
+# ...s...
+road_8 = ....... ...s... ...s... .SSnSS. .SSHSS. ...H... ...s...
+road_8.chance = -7
+
+
+# 接続A：左右2マス隣に道路が無い場合、道路の接続を優先(100%)
+# .....
+# ..s..
+# SSnSS
+# ..s..
+# .....
+road_9 = ..... ..s.. SSnSS ..s.. .....
+road_9.chance = -7
+
+# 接続A'：直線道路は条件を緩和、道路の接続を優先(100%)
+# ..s..
+# .SsS.
+# .SnS.
+# ..s..
+# .....
+road_10 = ..s.. .SsS. .SnS. ..s.. .....
+road_10.chance = -7
+
+
+# 接続B（斜/L字）：※建築防止目的もあり(100%)
+# Ss.
+# sn.
+# ...
+road_11 = Ss. sn. ...
+road_11.chance = -7
+# 対称
+road_12 = .sS .ns ...
+road_12.chance = -7
+
+# 接続C1：両側から道路を延伸して運悪く1マスズレていた場合、接続を優先し道路の延伸を"例外的"に許可(100%)
+# .s...
+# SsSS.
+# ..n..
+# ..s..
+# ..s..
+road_13 = .s... SsSS. ..n.. ..s.. ..s..
+road_13.chance = -7
+# 対称
+road_14 = ...s. .SSsS ..n.. ..s.. ..s..
+road_14.chance = -7
+
+# 接続C2：両側から道路を延伸して運悪く1マスズレていた場合、道路を延伸してL字路で接続。例外1の補完(100%)
+# .s...
+# SsSS.
+# .sn..
+# .Ss..
+# ..s..
+road_15 = .s... SsSS. ..n.. ..s.. ..s..
+road_15.chance = -7
+# 対称
+road_16 = ...s. .SSsS ..ns. ..sS. ..s..
+road_16.chance = -7

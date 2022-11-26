@@ -1,0 +1,31 @@
+Obj=symbol
+name=GoodsCategories
+copyright=Ranran
+# 0 is for special freight
+Image[0]=> goods-category.1.1
+# 混載
+Image[1]=> goods-category.0.1
+# ばら荷
+Image[2]=> goods-category.0.2
+# 石油類
+Image[3]=> goods-category.0.3
+# 低温
+Image[4]=> goods-category.0.4
+# 飲料 未使用?
+Image[5]=> goods-category.1.6
+# 長物
+Image[6]=> goods-category.0.6
+# 紛体
+Image[7]=> goods-category.0.7
+#
+# 専用貨物をアイコン利用のためにカテゴリ化
+# 紙
+Image[8]=> goods-category.1.2
+# 鉄鋼
+Image[9]=> goods-category.1.3
+# 自動車
+Image[10]=> goods-category.1.4
+# 牛乳
+Image[11]=> goods-category.0.5
+# ゴミ
+Image[12]=> goods-category.1.5

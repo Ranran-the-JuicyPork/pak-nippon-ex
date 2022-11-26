@@ -2,10 +2,24 @@
 obj=building
 name=np-cur-parking-1
 copyright=wa
-type=cur
-passengers=2
-build_time=200
-chance=50
+type=com
+
+chance=20
+
+Level=10
+mail_demand=0
+population_and_visitor_demand_capacity=100
+class_proportion[0]=10
+class_proportion[1]=10
+class_proportion[2]=7
+class_proportion[3]=3
+class_proportion[4]=2
+employment_capacity=1
+class_proportion_jobs[0]=1
+class_proportion_jobs[1]=0
+class_proportion_jobs[2]=0
+class_proportion_jobs[3]=0
+class_proportion_jobs[4]=0
 
 dims=2,2,4
 
@@ -46,10 +60,24 @@ backImage[3][1][1][0][0][1]=parking-1-tile.3.7
 obj=building
 name=np-cur-parking-2
 copyright=wa
-type=cur
-passengers=2
-build_time=2200
-chance=30
+type=com
+
+chance=15
+
+Level=12
+mail_demand=0
+population_and_visitor_demand_capacity=150
+class_proportion[0]=10
+class_proportion[1]=10
+class_proportion[2]=7
+class_proportion[3]=3
+class_proportion[4]=2
+employment_capacity=2
+class_proportion_jobs[0]=9
+class_proportion_jobs[1]=1
+class_proportion_jobs[2]=0
+class_proportion_jobs[3]=0
+class_proportion_jobs[4]=0
 
 dims=3,3,4
 
@@ -130,10 +158,24 @@ backImage[3][2][2][0][0][1]=parking-2-tile.5.11
 obj=building
 name=np-cur-parking-3
 copyright=wa
-type=cur
-passengers=4
-build_time=4200
+type=com
+
 chance=50
+
+Level=15
+mail_demand=1
+population_and_visitor_demand_capacity=100
+class_proportion[0]=10
+class_proportion[1]=10
+class_proportion[2]=7
+class_proportion[3]=3
+class_proportion[4]=2
+employment_capacity=2
+class_proportion_jobs[0]=9
+class_proportion_jobs[1]=1
+class_proportion_jobs[2]=0
+class_proportion_jobs[3]=0
+class_proportion_jobs[4]=0
 
 dims=2,2,4
 
@@ -174,10 +216,24 @@ backImage[3][1][1][0][0][1]=parking-3-tile.3.7
 obj=building
 name=np-cur-parking-4
 copyright=wa
-type=cur
-passengers=8
-build_time=6200
+type=com
+
 chance=30
+
+Level=18
+mail_demand=1
+population_and_visitor_demand_capacity=200
+class_proportion[0]=10
+class_proportion[1]=10
+class_proportion[2]=7
+class_proportion[3]=3
+class_proportion[4]=2
+employment_capacity=3
+class_proportion_jobs[0]=9
+class_proportion_jobs[1]=1
+class_proportion_jobs[2]=0
+class_proportion_jobs[3]=0
+class_proportion_jobs[4]=0
 
 dims=3,3,4
 
@@ -258,10 +314,24 @@ backImage[3][2][2][0][0][1]=parking-4-tile.5.11
 obj=building
 name=np-cur-parking-5
 copyright=wa
-type=cur
-passengers=12
-build_time=7200
-chance=15
+type=com
+
+chance=10
+
+Level=22
+mail_demand=1
+population_and_visitor_demand_capacity=300
+class_proportion[0]=10
+class_proportion[1]=10
+class_proportion[2]=7
+class_proportion[3]=3
+class_proportion[4]=2
+employment_capacity=4
+class_proportion_jobs[0]=9
+class_proportion_jobs[1]=1
+class_proportion_jobs[2]=0
+class_proportion_jobs[3]=0
+class_proportion_jobs[4]=0
 
 dims=2,3,4
 
@@ -366,10 +436,24 @@ backImage[3][1][2][0][0][1]=parking-5-tile.9.11
 obj=building
 name=np-cur-parking-6
 copyright=wa
-type=cur
-passengers=20
-build_time=8200
-chance=15
+type=com
+
+chance=5
+
+Level=25
+mail_demand=1
+population_and_visitor_demand_capacity=400
+class_proportion[0]=10
+class_proportion[1]=10
+class_proportion[2]=7
+class_proportion[3]=3
+class_proportion[4]=2
+employment_capacity=5
+class_proportion_jobs[0]=7
+class_proportion_jobs[1]=2
+class_proportion_jobs[2]=1
+class_proportion_jobs[3]=0
+class_proportion_jobs[4]=0
 
 dims=2,2,4
 

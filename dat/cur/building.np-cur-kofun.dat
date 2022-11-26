@@ -3,11 +3,28 @@ obj=building
 name=np-cur-kofun-1
 copyright=wa
 type=cur
-passengers=10
-build_time=0
+#passengers=10
+build_time=250
 chance=20
 
 dims=4,3,4
+
+intro_year=1492
+retire_year=2000
+
+population_and_visitor_demand_capacity=60
+employment_capacity=1
+mail_demand=0
+class_proportion[0]=20
+class_proportion[1]=10
+class_proportion[2]=5
+class_proportion[3]=2
+class_proportion[4]=1
+class_proportion_jobs[0]=1
+class_proportion_jobs[1]=0
+class_proportion_jobs[2]=0
+class_proportion_jobs[3]=0
+class_proportion_jobs[4]=0
 
 backImage[0][0][0][0][0][0]=kofun-1-tile.0.0
 backImage[0][0][1][0][0][0]=kofun-1-tile.0.1
@@ -111,11 +128,28 @@ obj=building
 name=np-cur-kofun-2
 copyright=wa
 type=cur
-passengers=10
+#passengers=10
 build_time=0
 chance=20
 
 dims=3,3,1
+
+intro_year=1492
+retire_year=2000
+
+population_and_visitor_demand_capacity=60
+employment_capacity=1
+mail_demand=0
+class_proportion[0]=20
+class_proportion[1]=10
+class_proportion[2]=5
+class_proportion[3]=2
+class_proportion[4]=1
+class_proportion_jobs[0]=1
+class_proportion_jobs[1]=0
+class_proportion_jobs[2]=0
+class_proportion_jobs[3]=0
+class_proportion_jobs[4]=0
 
 backImage[0][0][0][0][0][0]=kofun-2-tile.0.0
 backImage[0][0][1][0][0][0]=kofun-2-tile.0.1

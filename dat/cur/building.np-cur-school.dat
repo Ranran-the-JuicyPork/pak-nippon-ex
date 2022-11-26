@@ -3,9 +3,26 @@ obj=building
 name=np-cur-school-1
 copyright=wa
 type=cur
-passengers=10
+#passengers=10
 build_time=1250
-chance=50
+chance=60
+
+intro_year=1975
+#retire_year=
+
+population_and_visitor_demand_capacity=1
+employment_capacity=400
+mail_demand=2
+class_proportion[0]=25
+class_proportion[1]=15
+class_proportion[2]=7
+class_proportion[3]=2
+class_proportion[4]=1
+class_proportion_jobs[0]=47
+class_proportion_jobs[1]=1
+class_proportion_jobs[2]=1
+class_proportion_jobs[3]=1
+class_proportion_jobs[4]=0
 
 dims=3,3,4
 
@@ -87,9 +104,26 @@ obj=building
 name=np-cur-school-2
 copyright=wa
 type=cur
-passengers=20
+#passengers=20
 build_time=2250
-chance=50
+chance=60
+
+intro_year=1985
+#retire_year=
+
+population_and_visitor_demand_capacity=1
+employment_capacity=500
+mail_demand=3
+class_proportion[0]=25
+class_proportion[1]=15
+class_proportion[2]=7
+class_proportion[3]=2
+class_proportion[4]=1
+class_proportion_jobs[0]=47
+class_proportion_jobs[1]=1
+class_proportion_jobs[2]=1
+class_proportion_jobs[3]=1
+class_proportion_jobs[4]=0
 
 dims=4,4,4
 
@@ -227,9 +261,26 @@ obj=building
 name=np-cur-school-3
 copyright=wa
 type=cur
-passengers=30
+#passengers=30
 build_time=4000
-chance=50
+chance=60
+
+intro_year=1985
+#retire_year=
+
+population_and_visitor_demand_capacity=1
+employment_capacity=500
+mail_demand=3
+class_proportion[0]=25
+class_proportion[1]=15
+class_proportion[2]=7
+class_proportion[3]=2
+class_proportion[4]=1
+class_proportion_jobs[0]=47
+class_proportion_jobs[1]=1
+class_proportion_jobs[2]=1
+class_proportion_jobs[3]=1
+class_proportion_jobs[4]=0
 
 dims=3,3,4
 
@@ -311,9 +362,26 @@ obj=building
 name=np-cur-school-4
 copyright=wa
 type=cur
-passengers=10
+#passengers=10
 build_time=7750
 chance=30
+
+intro_year=1875
+retire_year=2000
+
+population_and_visitor_demand_capacity=1
+employment_capacity=200
+mail_demand=2
+class_proportion[0]=25
+class_proportion[1]=15
+class_proportion[2]=7
+class_proportion[3]=2
+class_proportion[4]=1
+class_proportion_jobs[0]=48
+class_proportion_jobs[1]=1
+class_proportion_jobs[2]=1
+class_proportion_jobs[3]=0
+class_proportion_jobs[4]=0
 
 dims=3,3,4
 
@@ -395,9 +463,26 @@ obj=building
 name=np-cur-university
 copyright=wa
 type=cur
-passengers=30
+#passengers=30
 build_time=8500
 chance=20
+
+intro_year=1985
+#retire_year=
+
+population_and_visitor_demand_capacity=50
+employment_capacity=1500
+mail_demand=10
+class_proportion[0]=25
+class_proportion[1]=15
+class_proportion[2]=7
+class_proportion[3]=2
+class_proportion[4]=1
+class_proportion_jobs[0]=47
+class_proportion_jobs[1]=1
+class_proportion_jobs[2]=1
+class_proportion_jobs[3]=1
+class_proportion_jobs[4]=0
 
 dims=4,4,4
 
@@ -663,9 +748,26 @@ obj=building
 name=np-cur-kindergarten
 copyright=wa
 type=cur
-passengers=30
+#passengers=30
 build_time=5750
 chance=15
+
+intro_year=1975
+#retire_year=
+
+population_and_visitor_demand_capacity=10
+employment_capacity=10
+mail_demand=1
+class_proportion[0]=25
+class_proportion[1]=15
+class_proportion[2]=7
+class_proportion[3]=2
+class_proportion[4]=1
+class_proportion_jobs[0]=9
+class_proportion_jobs[1]=1
+class_proportion_jobs[2]=0
+class_proportion_jobs[3]=0
+class_proportion_jobs[4]=0
 
 dims=2,2,4
 

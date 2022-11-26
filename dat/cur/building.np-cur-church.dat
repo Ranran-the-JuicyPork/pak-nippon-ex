@@ -4,9 +4,26 @@ name=np-cur-church
 copyright=wa
 type=cur
 chance=15
-passengers=30
+#passengers=30
 build_time=4500
 dims=2,2,4
+
+#intro_year=1492
+#retire_year=2000
+
+population_and_visitor_demand_capacity=80
+employment_capacity=5
+mail_demand=2
+class_proportion[0]=5
+class_proportion[1]=4
+class_proportion[2]=3
+class_proportion[3]=2
+class_proportion[4]=1
+class_proportion_jobs[0]=20
+class_proportion_jobs[1]=10
+class_proportion_jobs[2]=5
+class_proportion_jobs[3]=2
+class_proportion_jobs[4]=1
 
 backImage[0][0][0][0][0][0]=church-tile.0.0
 backImage[0][0][1][0][0][0]=church-tile.0.1

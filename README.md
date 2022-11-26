@@ -1,12 +1,31 @@
-# pak.nippon
+# pak.nippon extended
 
-独自のsimutrans用pakセットを作ってみよう計画。未完成。
+(´・ω・｀)ずいぶん昔にらんらんからもらったpak.nippon-Ex(0.2.0)を最新版に対応させよう計画
+
+※※※※※　注意　※※※※※※※
+
+(´・ω・｀)standardのpakを入れてはいけません(特に123.0以降のもの)
+
+(´・ω・｀)起動ができなくなったり、起動できても画像表示しようとしてクラッシュするよ
+
+(´・ω・｀)extended用のmakeobjでpakしろください
+
+## 目的
+(´・ω・｀)動作検証が主目的なので理解して？
+
+-64ピクセルサイズのパクセでのUIテスト
+
+-各種機能テスト
+
+-複タイル市内建築物の動作確認
+ぷりっ氏曰く、extended(THleaderHによるコード)では壊れているので検証や修正が必要。ブリテンpakには複タイル市内建築物がないので何年も放置されてきた
+
 
 ## 導入方法
 
-### 1. Simutrans本体のインストール
-pak.nipponを実行するにはバージョン123.0以降のSimutransが必要です。
-最新のSimutrans本体は[SourceForgeのプロジェクトページ](http://sourceforge.net/projects/simutrans/files/simutrans/)からダウンロードできます。
+### 1. Simutrans extended本体のインストール
+pak.nippon-exを実行するにはバージョン14.20以降のSimutrans extendedが必要です。
+https://bridgewater-brunel.me.uk/downloads/nightly/
 
 ### 2. pak.nipponのインストール
 pak.nipponは[Releaseページ](https://github.com/wa-st/pak-nippon/releases)からダウンロードできます。
@@ -16,9 +35,9 @@ pak.nipponは[Releaseページ](https://github.com/wa-st/pak-nippon/releases)か
 などを参考にしてください。
 
 ### 3. 追加アドオンのインストール
+(´・ω・｀)所謂standardのpakには対応していません
 
-pak.nipponはPak64用のアドオンの多く（車両、建築物、トンネルなど）をそのまま追加できますが、
-way系(線路・道路など）、way-object系(架線など）、bridge系(橋梁)のアドオンは利用できません。
+(´・ω・｀)extended用のmakeobjでpakしろください
 
 
 ## ライセンス

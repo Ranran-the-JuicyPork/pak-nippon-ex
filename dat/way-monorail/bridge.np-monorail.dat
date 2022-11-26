@@ -7,6 +7,9 @@ cost=16000
 maintenance=500
 topspeed=80
 max_length=3
+max_height=3
+
+has_own_way_graphics=1
 
 cursor=monorail-ramp.8.1
 icon=> monorail-ramp.8.0
@@ -86,6 +89,9 @@ topspeed=80
 max_length=20
 pillar_distance=1
 pillar_asymmetric=1
+
+max_height=4
+has_own_way_graphics=1
 
 cursor=monorail-bridge.8.1
 icon=> monorail-bridge.8.0
